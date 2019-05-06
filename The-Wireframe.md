@@ -1,2 +1,13 @@
 Early on in the project I created a mock up wireframe based on some sketches and designs for the layout of the application,
 the link to the original wireframe can be found [Here](https://www.figma.com/proto/VaqweGae89b6p5sSpcV88Rsn/Cardography?node-id=0%3A1&scaling=min-zoom)  
+
+From that basic mock up I ran a user testing session with a few of my course mates. It lasted for roughly an hour and a half and I received beneficial feedback from the users which included as follows: 
+*  UI Needs work/Menu needs to be clearer  - This means I will need to improve the current android style assets I am using and add all the buttons functions that still need to be added, in a much more crisp style
+*  Different types of cards  - more variants, as I only had one card in the user testing, I will continue to use adobe illustrator and photoshop for this
+*  Zoom in/out of map  - This along with more changes to help to make it clear where you are and that you are looking at a intractable map.
+* Text needs to be bigger  - This was mentioned more than once, especially for the menu text
+*  Different notification for the cards  - I found this feedback interesting, the design of I used for the notification didn't make it clear that the user saw a new card and thus needs to be improved
+*  How close to the place to collect the card?/remove range needed to collect cards  - this was feedback given by the iMedia students as they cared more for the traveling and location aspect rather than mechanics of collecting the cards. They didn't want to see the same function that is in Pokemon where you need to be really close to the card in this case to collect it.
+*  Put card stats that make sense - information not bars -  This feedback is another example I have gotten where the location is more important (to the users I tested) than the mechanics of the card and thus they wanted more information about the place on the card rather than stats
+*  Have a basic tutorial/help section -  this will be need at the start of the app to example how to use it, since I wont be there to explain it. This will be opened right after the landing page.
+*  Create route based on card locations -  This idea was given by one of the users to make it you can map out a route based on the cards you want to collect and follow it.
