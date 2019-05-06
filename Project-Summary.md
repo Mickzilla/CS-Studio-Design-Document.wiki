@@ -1,0 +1,1 @@
+For CS Studio I was tasked with creating an interaction to be used, outlining the process and develop on feedback of my interaction. I decided I would create the concept of an application 
