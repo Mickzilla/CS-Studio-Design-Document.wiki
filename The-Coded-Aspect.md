@@ -15,12 +15,19 @@ The main issue I got was trying to get the map to track where you were, the func
 The error code was from buildGoogleApiClient which I tried to use but caused the error and then I cut the code due to it. This code can be found below and would be inserted after the `mMap.setMyLocationEnabled(true); ` and is reasonable for all @Overrides at the bottom of my code.
 
 `protected synchronized void buildGoogleApiClient()`
+
 `{`
+
   `client = new GoogleApiClient.Builder(this)`
+
   `.addConnectionCallbacks(this)`
+
   `.addOnConnectionFailedListener(this)`
+
   `.addApi(LocationServices.API)`
+
   `.build();`
+
 `}`
 
 it was the `.addApi(LocationServices.API)` that was causing the error and I was unable to import either LocationServices or API as a class to try and resolve the issue.
