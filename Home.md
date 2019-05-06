@@ -9,4 +9,4 @@ This wiki will serve as the place I document my project's status as of the end o
 
 * [Future Work](https://github.com/Mickzilla/CS-Studio-Design-Document/wiki/Future-Work)
 
-* [Bugs](https://github.com/Mickzilla/CS-Studio-Design-Document/wiki/Bugs)
+
