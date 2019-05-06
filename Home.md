@@ -1,2 +1,4 @@
-Welcome to my CS-Studio-Design-Document wiki!
-This wiki will serve as the place I document my projects status as of the end of the semester, mos
+Welcome to my CS Studio Design Document wiki!
+This wiki will serve as the place I document my projects status as of the end of the semester, mostly involving the updated version of my wireframe based on feedback and improvements from user testing. There is also a description of one of the functions core to the application (implementing Google Maps) carried out in Android Studio. Finally I will outline some bugs I ran into along the way along with ways to improve the application beyond this semester. 
+
+ 
