@@ -10,4 +10,6 @@ I eventually narrowed down on the theme of traveling and incorporating landmarks
 The name _Cardography_ is simply a fun pun I thought for the app as a play on words of card and cartography. Below are the cards I created for the project. I used Adobe illustrator to create them.
 
 ![](https://github.com/Mickzilla/CS-Studio-Design-Document/blob/master/Cardagraphy_MontSaintMichel.png)
+
+![](https://github.com/Mickzilla/CS-Studio-Design-Document/blob/master/Cardagraphy_EiffelTower.png)
     
