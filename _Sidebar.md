@@ -1,5 +1,5 @@
-[Home](https://github.com/Mickzilla/CS-Studio-Design-Document/wiki)
+* [Home](https://github.com/Mickzilla/CS-Studio-Design-Document/wiki)
 
-[Project Summary](https://github.com/Mickzilla/CS-Studio-Design-Document/wiki/Project-Summary)
+* [Project Summary](https://github.com/Mickzilla/CS-Studio-Design-Document/wiki/Project-Summary)
 
-[Bugs](https://github.com/Mickzilla/CS-Studio-Design-Document/wiki/Bugs)
+* [Bugs](https://github.com/Mickzilla/CS-Studio-Design-Document/wiki/Bugs)
