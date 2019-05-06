@@ -13,3 +13,5 @@ From that basic mock up I ran a user testing session with a few of my course mat
 *  Create route based on card locations -  This idea was given by one of the users to make it you can map out a route based on the cards you want to collect and follow it.
 
 ## The New Wireframe
+
+From the feedback I was given I managed to expand the wireframe on some of the core issues, I cleaned up the UI, added more cards and a cleaner version of the _collections_ section. I added in a tutorial that opens when the application is first launched and that can be accessed again in the settings under _help_.
