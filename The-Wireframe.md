@@ -11,3 +11,5 @@ From that basic mock up I ran a user testing session with a few of my course mat
 *  Put card stats that make sense - information not bars -  This feedback is another example I have gotten where the location is more important (to the users I tested) than the mechanics of the card and thus they wanted more information about the place on the card rather than stats
 *  Have a basic tutorial/help section -  this will be need at the start of the app to example how to use it, since I wont be there to explain it. This will be opened right after the landing page.
 *  Create route based on card locations -  This idea was given by one of the users to make it you can map out a route based on the cards you want to collect and follow it.
+
+# The New Wireframe # 
