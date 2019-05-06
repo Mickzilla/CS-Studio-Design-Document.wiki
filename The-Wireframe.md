@@ -12,4 +12,4 @@ From that basic mock up I ran a user testing session with a few of my course mat
 *  Have a basic tutorial/help section -  this will be need at the start of the app to example how to use it, since I wont be there to explain it. This will be opened right after the landing page.
 *  Create route based on card locations -  This idea was given by one of the users to make it you can map out a route based on the cards you want to collect and follow it.
 
-# The New Wireframe # 
+## The New Wireframe
