@@ -8,6 +8,7 @@ With that in mind the key aspects of my app were as follows:
 I eventually narrowed down on the theme of traveling and incorporating landmarks and locations as the objects people would collect, manifested in the form of collectable cards. These cards would be a means of 1) getting people to travel and visit locations and 2) have a way for people to have a digital representation of the places they have been that will build up over time as they explore their local area, country or even the whole world.
 
 The name _Cardography_ is simply a fun pun I thought for the app as a play on words of card and cartography. Below are the cards I created for the project. I used Adobe illustrator to create them.
+https://github.com/Mickzilla/CS-Studio-Design-Document/blob/master/Cardagraphy_MontSaintMichel.png
 
 
     
