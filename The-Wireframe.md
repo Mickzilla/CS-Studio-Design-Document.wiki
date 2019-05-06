@@ -1,1 +1,2 @@
-....
+Early on in the project I created a mock up wireframe based on some sketches and designs for the layout of the application,
+the link to the original wireframe can be found [Here](https://www.figma.com/proto/VaqweGae89b6p5sSpcV88Rsn/Cardography?node-id=0%3A1&scaling=min-zoom)  
