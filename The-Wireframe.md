@@ -18,7 +18,7 @@ From that basic mock up I ran a user testing session with a few of my course mat
 
 From the feedback I was given I managed to expand the wireframe on some of the core issues, I cleaned up the UI, added more cards and a cleaner version of the _collections_ section. I added in a tutorial that opens when the application is first launched and that can be accessed again in the settings under _help_. Finally I updated the cards to give more information about the places that would interest the traveller rather than abstract statistics similar to a Top Trump card which is what my first iteration of the cards tried to mimic. I added a rarity scale to help the user understand how important a place could be when they visit.
 
-Below I will outline how I picture the user interact with the current version of the wireframe (which can be found [Here](https://www.figma.com/proto/J28gsqV7Q83DU89Nyko6NCsc/Cardography-V2?node-id=0%3A1&scaling=scale-down)
+Below I will outline how I picture the user would interact with the current version of the wireframe (which can be found [Here](https://www.figma.com/proto/J28gsqV7Q83DU89Nyko6NCsc/Cardography-V2?node-id=0%3A1&scaling=scale-down)
 
 * Firstly the user is presented with the landing page, prompted to login with an email and password.
 * Next the user will provide permission (if they choose too) to allow the app access to their phone's location services.
